@@ -1,0 +1,5 @@
+<div class="app-contenedor-fichas">
+    @for (tarea of taskManager.getTasks(); track tarea.nombre)
+    <app-ficha-tarea [tarea]="tareaActual"></app-ficha-tarea>
+</div>
+
